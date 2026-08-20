@@ -1,16 +1,3 @@
-<<<<<<< HEAD
-=======
-#!/usr/bin/env python3
-"""
-Scans the content/ folder and writes manifest.json describing the full
-folder/file tree. Run this locally if you want to preview the site
-before pushing — the GitHub Action runs it automatically on every push,
-so it is never required, only useful for local testing.
-
-Usage:
-    python3 scripts/generate_manifest.py
-"""
->>>>>>> 5586d9efa7e8b3f252acdb2dc135d0e58dafb036
 
 import json
 import os
